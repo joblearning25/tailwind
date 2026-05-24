@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind - Day 2 (Box Model & Text Properties)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+    
+    <div class="max-w-4xl mx-auto p-8">
+        
+        <!-- Heading Style - text colors, backgrounds, fonts -->
+        <h1 class="text-5xl font-bold text-blue-700 bg-gradient-to-r from-blue-50 to-blue-100 p-4 rounded-xl text-center">
+            Hello There! 👋
+        </h1>
+
+        <!-- Paragraph with text properties -->
+        <p class="text-gray-700 leading-loose tracking-wide mt-6 text-justify">
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. 
+            Doloremque ipsam veniam dolore odio deserunt adipisci sint quae 
+            praesentium, maxime explicabo, accusamus iste, ipsa numquam veritatis sunt. 
+            Nostrum fugiat cumque sit! Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+            Inventore sit veniam quisquam aliquam sunt vitae, perferendis doloribus delectus voluptates nisi ullam alias 
+            consectetur ipsum, vel atque id recusandae ab quos?
+        </p>
+
+        <!-- BOX MODEL in Tailwind - This is the most important part! -->
+        <!-- Original CSS in external file would have had margin, padding, border -->
+        <!-- Here's a div with all box model properties -->
+        <div class="
+            mt-8           /* margin-top */
+            mb-8           /* margin-bottom */
+            p-8            /* padding: 32px on all sides */
+            border-4       /* border width: 4px */
+            border-amber-500  /* border color */
+            rounded-xl     /* border-radius: 12px */
+            bg-white       /* background */
+            shadow-lg      /* box shadow */
+        ">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4">Box Model Example</h2>
+            <p class="text-gray-600">
+                This div shows the Box Model in Tailwind CSS:
+            </p>
+            <ul class="list-disc list-inside mt-3 text-gray-600 space-y-1">
+                <li><span class="font-semibold">Margin (mt-8, mb-8)</span> = Space outside the border</li>
+                <li><span class="font-semibold">Border (border-4, border-amber-500)</span> = The line around the padding</li>
+                <li><span class="font-semibold">Padding (p-8)</span> = Space between content and border</li>
+                <li><span class="font-semibold">Content</span> = The text inside</li>
+            </ul>
+        </div>
+
+        <!-- Another Box Model Example with different values -->
+        <div class="
+            my-6          /* margin vertical: 24px */
+            mx-auto       /* margin horizontal: auto (centers the div) */
+            p-4           /* padding: 16px */
+            border-2      /* border: 2px */
+            border-blue-400
+            rounded-lg
+            bg-blue-50
+            max-w-lg      /* maximum width */
+        ">
+            <p class="text-blue-800">This box has different margin, padding, and border values!</p>
+        </div>
+
+        <!-- Links Styling -->
+        <div class="mt-8 flex gap-4 justify-center">
+            <a href="https://linkedin.com" class="text-blue-600 hover:text-blue-800 underline hover:no-underline transition">
+                LinkedIn Chats
+            </a>
+            <span class="text-gray-400">/</span>
+            <a href="https://google.com" class="text-blue-600 hover:text-blue-800 underline hover:no-underline transition">
+                Google Search
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>

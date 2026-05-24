@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind - IDs vs Classes Concept</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+    
+    <div class="max-w-3xl mx-auto p-8">
+        
+        <h1 class="text-3xl font-bold text-center text-gray-800 mb-8">
+            CSS IDs vs Classes — Now in Tailwind!
+        </h1>
+        
+        <!-- 
+            In traditional CSS:
+            - ID (#para1) = unique style for one element
+            - Class (.para4) = same style for multiple elements
+            
+            In Tailwind CSS:
+            - Apply classes directly to each element
+            - For unique styles: add specific classes to that element
+            - For repeated styles: use the same classes on multiple elements
+        -->
+        
+        <div class="bg-blue-50 p-4 rounded-lg mb-6">
+            <h2 class="font-bold text-blue-800 mb-2">🔷 UNIQUE STYLES (Like IDs)</h2>
+            <p class="text-gray-600">Each paragraph has its own unique combination of classes</p>
+        </div>
+
+        <!-- para1 - Unique: blue background, white text, large padding -->
+        <p class="bg-blue-600 text-white p-6 rounded-xl text-lg mb-4">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quidem sed quam consectetur doloremque a neque odit, nobis incidunt, voluptate dolore ad asperiores quod reiciendis! Necessitatibus quaerat animi sapiente et ullam.
+        </p>
+
+        <!-- para2 - Unique: green background, white text, different styling -->
+        <p class="bg-green-600 text-white p-4 rounded-lg italic mb-4">
+            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Autem quidem possimus adipisci voluptas atque vel ipsum velit architecto modi eligendi expedita animi sapiente mollitia voluptate repellat praesentium exercitationem, tempore iusto.
+        </p>
+
+        <!-- para3 - Unique: red outline, different style -->
+        <p class="border-4 border-red-500 p-5 rounded-2xl text-gray-700 mb-6">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur deleniti fugit tempora, sit modi, numquam saepe vitae recusandae voluptatem quasi iste nostrum expedita repellendus dolorum qui, ullam laboriosam. Iure, cum.
+        </p>
+
+        <div class="bg-green-50 p-4 rounded-lg mb-6">
+            <h2 class="font-bold text-green-800 mb-2">🟢 REPEATED STYLES (Like Classes)</h2>
+            <p class="text-gray-600">All three paragraphs below use the SAME classes - they look identical!</p>
+        </div>
+
+        <!-- All three paragraphs use the SAME classes (just like a CSS class) -->
+        <p class="bg-amber-100 text-amber-800 p-4 rounded-lg border-l-8 border-amber-500 mb-3">
+            Welcome! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quidem sed quam consectetur doloremque a neque odit.
+        </p>
+
+        <p class="bg-amber-100 text-amber-800 p-4 rounded-lg border-l-8 border-amber-500 mb-3">
+            Welcome! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Autem quidem possimus adipisci voluptas atque vel ipsum.
+        </p>
+
+        <p class="bg-amber-100 text-amber-800 p-4 rounded-lg border-l-8 border-amber-500 mb-6">
+            Welcome! Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur deleniti fugit tempora, sit modi.
+        </p>
+
+        <!-- DIV Examples with unique IDs in traditional CSS, but in Tailwind we use unique class combinations -->
+        <div class="bg-purple-100 p-6 rounded-xl border-2 border-purple-400 mt-6">
+            <h2 class="font-bold text-purple-800 mb-2">📦 DIV 1 (Unique styling)</h2>
+            <p class="text-purple-700">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut velit, harum porro quia explicabo, dolorem omnis incidunt consequuntur dolor magnam nemo delectus inventore deleniti, reiciendis asperiores consequatur assumenda quisquam. Pariatur.</p>
+        </div>
+
+        <div class="bg-indigo-100 p-6 rounded-2xl border-4 border-indigo-500 mt-4 shadow-lg">
+            <h2 class="font-bold text-indigo-800 mb-2">📦 DIV 2 (Different unique styling)</h2>
+            <p class="text-indigo-700">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut velit, harum porro quia explicabo, dolorem omnis incidunt consequuntur dolor magnam nemo delectus inventore deleniti, reiciendis asperiores consequatur assumenda quisquam. Pariatur.</p>
+        </div>
+
+        <!-- Comparison Table -->
+        <!-- <div class="mt-10 bg-white rounded-xl shadow-lg overflow-hidden">
+            <div class="bg-gray-800 text-white p-4">
+                <h2 class="text-xl font-bold text-center">Traditional CSS vs Tailwind CSS</h2>
+            </div>
+            <table class="w-full text-left">
+                <thead class="bg-gray-100">
+                    <tr>
+                        <th class="p-3">Concept</th>
+                        <th class="p-3">Traditional CSS</th>
+                        <th class="p-3">Tailwind CSS</th>
+                    </tr>
+                </thead>
+                <tbody class="divide-y">
+                    <tr>
+                        <td class="p-3 font-semibold">Unique Style<br><span class="text-sm text-gray-500">(Like ID Selector)</span></td>
+                        <td class="p-3 font-mono text-sm">#para1 { color: red; }</td>
+                        <td class="p-3 font-mono text-sm">class="text-red-600"</td>
+                    </tr>
+                    <tr>
+                        <td class="p-3 font-semibold">Repeated Style<br><span class="text-sm text-gray-500">(Like Class Selector)</span></td>
+                        <td class="p-3 font-mono text-sm">.warning { color: orange; }</td>
+                        <td class="p-3 font-mono text-sm">class="text-orange-500"</td>
+                    </tr>
+                    <tr class="bg-amber-50">
+                        <td class="p-3 font-semibold">Multiple Styles<br><span class="text-sm text-gray-500">(Combining properties)</span></td>
+                        <td class="p-3 font-mono text-sm">.card { padding: 20px; border-radius: 8px; background: white; }</td>
+                        <td class="p-3 font-mono text-sm">class="p-5 rounded-lg bg-white"</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div> -->
+
+    </div>
+
+</body>
+</html>

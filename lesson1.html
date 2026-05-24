@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS - Day 1</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="p-8">
+    
+    <!-- Instead of writing CSS in <style> tag, 
+         you add classes directly to elements -->
+    
+    <!-- h2 with: color: burlywood; background: black; font-size: 40px; font-weight: 800; -->
+    <!-- Original CSS: h2 { color: burlywood; background-color: black; font-size: 40px; font-weight: 800; font-variant: small-caps; } -->
+    <h2 class="text-amber-600 bg-black text-4xl font-extrabold uppercase">
+        Classic Cakes
+    </h2>
+    
+    <!-- p with: color: brown; background: blanchedalmond; text-align: center; -->
+    <p class="text-amber-800 bg-amber-100 text-center p-4 rounded-lg mt-4">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt magnam alias molestiae deleniti, asperiores dolore error facilis voluptates pariatur soluta commodi laudantium cumque necessitatibus, aperiam voluptatum. Sapiente voluptates doloribus laborum.
+    </p>
+
+    <!-- h3 with: color: white; background: black; font-size: 40px; -->
+    <h3 class="text-white bg-black text-4xl px-4 py-2 inline-block rounded-lg mt-6">
+        Birthday Cakes
+    </h3>
+    
+    <p class="text-gray-700 mt-2">
+        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rerum totam deleniti asperiores, quidem possimus voluptatibus ex eaque excepturi animi delectus aspernatur laboriosam harum cum, repellat minima id necessitatibus eligendi dolor!
+    </p>
+
+    <h3 class="text-white bg-black text-4xl px-4 py-2 inline-block rounded-lg mt-6">
+        Biscuit Cakes
+    </h3>
+    
+    <p class="text-gray-700 mt-2">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum eaque earum ut fugit, dolorem quibusdam, numquam nemo dicta totam atque in nesciunt voluptatibus error obcaecati quidem deserunt temporibus voluptatem mollitia.
+    </p>
+
+    <!-- marquee (though marquee is obsolete, here's a Tailwind alternative) -->
+    <div class="bg-amber-500 text-white text-center py-3 mt-6 font-bold animate-pulse">
+        Very Nice Flavor! 🎂
+    </div>
+    
+    <!-- b tag for bold + discount styling -->
+    <div class="bg-green-600 text-white text-center py-2 mt-3 rounded-lg font-bold">
+        Get Our Products at 20% Discount 🎉
+    </div>
+
+</body>
+</html>
