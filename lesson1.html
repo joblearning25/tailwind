@@ -3,50 +3,189 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tailwind CSS - Day 1</title>
+    <title>Tailwind CSS - Day 1: Text & Typography</title>
+    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="p-8">
-    
-    <!-- Instead of writing CSS in <style> tag, 
-         you add classes directly to elements -->
-    
-    <!-- h2 with: color: burlywood; background: black; font-size: 40px; font-weight: 800; -->
-    <!-- Original CSS: h2 { color: burlywood; background-color: black; font-size: 40px; font-weight: 800; font-variant: small-caps; } -->
-    <h2 class="text-amber-600 bg-black text-4xl font-extrabold uppercase">
-        Classic Cakes
-    </h2>
-    
-    <!-- p with: color: brown; background: blanchedalmond; text-align: center; -->
-    <p class="text-amber-800 bg-amber-100 text-center p-4 rounded-lg mt-4">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt magnam alias molestiae deleniti, asperiores dolore error facilis voluptates pariatur soluta commodi laudantium cumque necessitatibus, aperiam voluptatum. Sapiente voluptates doloribus laborum.
-    </p>
+<body>
 
-    <!-- h3 with: color: white; background: black; font-size: 40px; -->
-    <h3 class="text-white bg-black text-4xl px-4 py-2 inline-block rounded-lg mt-6">
-        Birthday Cakes
-    </h3>
+    <!-- ======================================== -->
+    <!-- SECTION 1: HEADING SIZES -->
+    <!-- ======================================== -->
     
-    <p class="text-gray-700 mt-2">
-        Lorem ipsum dolor sit amet consectetur, adipisicing elit. Rerum totam deleniti asperiores, quidem possimus voluptatibus ex eaque excepturi animi delectus aspernatur laboriosam harum cum, repellat minima id necessitatibus eligendi dolor!
-    </p>
-
-    <h3 class="text-white bg-black text-4xl px-4 py-2 inline-block rounded-lg mt-6">
-        Biscuit Cakes
-    </h3>
-    
-    <p class="text-gray-700 mt-2">
-        Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum eaque earum ut fugit, dolorem quibusdam, numquam nemo dicta totam atque in nesciunt voluptatibus error obcaecati quidem deserunt temporibus voluptatem mollitia.
-    </p>
-
-    <!-- marquee (though marquee is obsolete, here's a Tailwind alternative) -->
-    <div class="bg-amber-500 text-white text-center py-3 mt-6 font-bold animate-pulse">
-        Very Nice Flavor! 🎂
+    <div class="bg-gray-100 p-8 mb-6">
+        <h2 class="text-lg font-bold mb-4">📝 1. Heading Sizes</h2>
+        
+        <h1 class="text-8xl">Heading 1 (text-8xl)</h1>
+        <h1 class="text-7xl">Heading 1 (text-7xl)</h1>
+        <h1 class="text-6xl">Heading 1 (text-6xl)</h1>
+        <h1 class="text-5xl">Heading 1 (text-5xl)</h1>
+        <h1 class="text-4xl">Heading 1 (text-4xl)</h1>
+        <h1 class="text-3xl">Heading 1 (text-3xl)</h1>
+        <h1 class="text-2xl">Heading 1 (text-2xl)</h1>
+        <h1 class="text-xl">Heading 1 (text-xl)</h1>
+        <h1 class="text-lg">Heading 1 (text-lg)</h1>
+        <h1 class="text-base">Heading 1 (text-base) - normal size</h1>
+        <h1 class="text-sm">Heading 1 (text-sm)</h1>
+        <h1 class="text-xs">Heading 1 (text-xs)</h1>
     </div>
+
+    <!-- ======================================== -->
+    <!-- SECTION 2: FONT WEIGHT (Boldness) -->
+    <!-- ======================================== -->
     
-    <!-- b tag for bold + discount styling -->
-    <div class="bg-green-600 text-white text-center py-2 mt-3 rounded-lg font-bold">
-        Get Our Products at 20% Discount 🎉
+    <div class="bg-gray-100 p-8 mb-6">
+        <h2 class="text-lg font-bold mb-4">📝 2. Font Weight (Boldness)</h2>
+        
+        <p class="font-thin">font-thin - The quick brown fox jumps</p>
+        <p class="font-extralight">font-extralight - The quick brown fox jumps</p>
+        <p class="font-light">font-light - The quick brown fox jumps</p>
+        <p class="font-normal">font-normal - The quick brown fox jumps</p>
+        <p class="font-medium">font-medium - The quick brown fox jumps</p>
+        <p class="font-semibold">font-semibold - The quick brown fox jumps</p>
+        <p class="font-bold">font-bold - The quick brown fox jumps</p>
+        <p class="font-extrabold">font-extrabold - The quick brown fox jumps</p>
+        <p class="font-black">font-black - The quick brown fox jumps</p>
+    </div>
+
+    <!-- ======================================== -->
+    <!-- SECTION 3: TEXT ALIGNMENT -->
+    <!-- ======================================== -->
+    
+    <div class="bg-gray-100 p-8 mb-6">
+        <h2 class="text-lg font-bold mb-4">📝 3. Text Alignment</h2>
+        
+        <p class="text-left bg-white p-2 mb-2">text-left - Left aligned text</p>
+        <p class="text-center bg-white p-2 mb-2">text-center - Center aligned text</p>
+        <p class="text-right bg-white p-2 mb-2">text-right - Right aligned text</p>
+        <p class="text-justify bg-white p-2">text-justify - Justified text spreads evenly across both left and right margins. This creates clean edges on both sides like newspapers and magazines.</p>
+    </div>
+
+    <!-- ======================================== -->
+    <!-- SECTION 4: TEXT TRANSFORM -->
+    <!-- ======================================== -->
+    
+    <div class="bg-gray-100 p-8 mb-6">
+        <h2 class="text-lg font-bold mb-4">📝 4. Text Transform</h2>
+        
+        <p class="normal-case bg-white p-2 mb-2">normal-case - The quick brown fox jumps</p>
+        <p class="uppercase bg-white p-2 mb-2">uppercase - The quick brown fox jumps</p>
+        <p class="lowercase bg-white p-2 mb-2">lowercase - The quick brown fox jumps</p>
+        <p class="capitalize bg-white p-2">capitalize - The quick brown fox jumps</p>
+    </div>
+
+    <!-- ======================================== -->
+    <!-- SECTION 5: TEXT DECORATION -->
+    <!-- ======================================== -->
+    
+    <div class="bg-gray-100 p-8 mb-6">
+        <h2 class="text-lg font-bold mb-4">📝 5. Text Decoration</h2>
+        
+        <p class="underline bg-white p-2 mb-2">underline - Underlined text</p>
+        <p class="overline bg-white p-2 mb-2">overline - Overlined text</p>
+        <p class="line-through bg-white p-2 mb-2">line-through - Strikethrough text</p>
+        <p class="no-underline bg-white p-2">no-underline - No underline (use for links)</p>
+    </div>
+
+    <!-- ======================================== -->
+    <!-- SECTION 6: TEXT COLOR -->
+    <!-- ======================================== -->
+    
+    <div class="bg-gray-100 p-8 mb-6">
+        <h2 class="text-lg font-bold mb-4">📝 6. Text Color</h2>
+        
+        <p class="text-blue-600 bg-white p-2 mb-2">text-blue-600 - Blue text</p>
+        <p class="text-red-600 bg-white p-2 mb-2">text-red-600 - Red text</p>
+        <p class="text-green-600 bg-white p-2 mb-2">text-green-600 - Green text</p>
+        <p class="text-yellow-600 bg-white p-2 mb-2">text-yellow-600 - Yellow text</p>
+        <p class="text-purple-600 bg-white p-2 mb-2">text-purple-600 - Purple text</p>
+        <p class="text-gray-600 bg-white p-2 mb-2">text-gray-600 - Gray text</p>
+        <p class="text-gray-400 bg-white p-2 mb-2">text-gray-400 - Light gray (muted)</p>
+        <p class="text-gray-900 bg-white p-2">text-gray-900 - Dark gray (almost black)</p>
+    </div>
+
+    <!-- ======================================== -->
+    <!-- SECTION 7: BACKGROUND COLOR -->
+    <!-- ======================================== -->
+    
+    <div class="bg-gray-100 p-8 mb-6">
+        <h2 class="text-lg font-bold mb-4">📝 7. Background Color</h2>
+        
+        <p class="bg-blue-600 text-white p-2 mb-2">bg-blue-600 - Blue background</p>
+        <p class="bg-red-600 text-white p-2 mb-2">bg-red-600 - Red background</p>
+        <p class="bg-green-600 text-white p-2 mb-2">bg-green-600 - Green background</p>
+        <p class="bg-yellow-600 text-white p-2 mb-2">bg-yellow-600 - Yellow background</p>
+        <p class="bg-purple-600 text-white p-2 mb-2">bg-purple-600 - Purple background</p>
+        <p class="bg-gray-600 text-white p-2 mb-2">bg-gray-600 - Gray background</p>
+        <p class="bg-gray-200 p-2">bg-gray-200 - Light gray background (dark text)</p>
+    </div>
+
+    <!-- ======================================== -->
+    <!-- SECTION 8: COMBINING CLASSES -->
+    <!-- ======================================== -->
+    
+    <div class="bg-gray-100 p-8 mb-6">
+        <h2 class="text-lg font-bold mb-4">📝 8. Combining Multiple Classes</h2>
+        
+        <p class="bg-blue-600 text-yellow-300 text-center p-4">
+            This text has: blue background + yellow text + centered + padding
+        </p>
+        <p class="bg-red-600 text-white text-right uppercase font-bold p-3 mt-2">
+            This text has: red background + white text + right aligned + uppercase + bold + padding
+        </p>
+    </div>
+
+    <!-- ======================================== -->
+    <!-- SECTION 9: LETTER SPACING -->
+    <!-- ======================================== -->
+    
+    <div class="bg-gray-100 p-8 mb-6">
+        <h2 class="text-lg font-bold mb-4">📝 9. Letter Spacing</h2>
+        
+        <p class="tracking-tighter bg-white p-2 mb-2">tracking-tighter - Very tight letters</p>
+        <p class="tracking-tight bg-white p-2 mb-2">tracking-tight - Tight letters</p>
+        <p class="tracking-normal bg-white p-2 mb-2">tracking-normal - Normal spacing</p>
+        <p class="tracking-wide bg-white p-2 mb-2">tracking-wide - Wide spacing</p>
+        <p class="tracking-wider bg-white p-2 mb-2">tracking-wider - Wider spacing</p>
+        <p class="tracking-widest bg-white p-2">tracking-widest - Widest spacing</p>
+    </div>
+
+    <!-- ======================================== -->
+    <!-- SECTION 10: LINE HEIGHT -->
+    <!-- ======================================== -->
+    
+    <div class="bg-gray-100 p-8 mb-6">
+        <h2 class="text-lg font-bold mb-4">📝 10. Line Height</h2>
+        
+        <p class="leading-tight bg-white p-2 mb-2 w-64">leading-tight - Tight line height makes lines closer together. This is good for headings.</p>
+        <p class="leading-normal bg-white p-2 mb-2 w-64">leading-normal - Normal line height. This is good for most content.</p>
+        <p class="leading-loose bg-white p-2 w-64">leading-loose - Loose line height makes lines farther apart. Good for readability.</p>
+    </div>
+
+    <!-- ======================================== -->
+    <!-- QUICK REFERENCE TABLE -->
+    <!-- ======================================== -->
+    
+    <div class="bg-gray-800 text-white p-6 rounded-lg">
+        <h2 class="text-xl font-bold mb-4 text-center">📚 Day 1 Summary - Text & Typography</h2>
+        <div class="grid grid-cols-2 gap-4 text-sm">
+            <div><span class="text-yellow-400">text-xs</span> → extra small</div>
+            <div><span class="text-yellow-400">text-center</span> → center align</div>
+            <div><span class="text-yellow-400">text-sm</span> → small</div>
+            <div><span class="text-yellow-400">text-right</span> → right align</div>
+            <div><span class="text-yellow-400">text-base</span> → normal</div>
+            <div><span class="text-yellow-400">uppercase</span> → ALL CAPS</div>
+            <div><span class="text-yellow-400">text-lg</span> → large</div>
+            <div><span class="text-yellow-400">lowercase</span> → all lowercase</div>
+            <div><span class="text-yellow-400">text-xl</span> → extra large</div>
+            <div><span class="text-yellow-400">capitalize</span> → First Letter Cap</div>
+            <div><span class="text-yellow-400">font-bold</span> → bold text</div>
+            <div><span class="text-yellow-400">underline</span> → underline text</div>
+            <div><span class="text-yellow-400">text-blue-600</span> → blue color</div>
+            <div><span class="text-yellow-400">line-through</span> → strikethrough</div>
+            <div><span class="text-yellow-400">bg-blue-600</span> → background</div>
+            <div><span class="text-yellow-400">tracking-wide</span> → letter spacing</div>
+        </div>
     </div>
 
 </body>

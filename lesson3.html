@@ -3,111 +3,321 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tailwind - IDs vs Classes Concept</title>
+    <title>Tailwind CSS - Day 3: Reusing Styles</title>
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body class="bg-gray-100">
-    
-    <div class="max-w-3xl mx-auto p-8">
+
+    <!-- HERO SECTION -->
+    <div class="bg-gradient-to-r from-green-700 to-green-600 text-white py-8">
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <i class="fas fa-leaf text-5xl mb-3 text-yellow-300"></i>
+            <h1 class="text-4xl md:text-5xl font-bold">Greenfield School</h1>
+            <p class="text-green-100 mt-2">Where Young Minds Grow</p>
+        </div>
+    </div>
+
+    <div class="max-w-5xl mx-auto px-4 py-8">
+
+        <!-- ======================================== -->
+        <!-- PROBLEM: Repeating the same classes -->
+        <!-- ======================================== -->
         
-        <h1 class="text-3xl font-bold text-center text-gray-800 mb-8">
-            CSS IDs vs Classes — Now in Tailwind!
-        </h1>
-        
-        <!-- 
-            In traditional CSS:
-            - ID (#para1) = unique style for one element
-            - Class (.para4) = same style for multiple elements
-            
-            In Tailwind CSS:
-            - Apply classes directly to each element
-            - For unique styles: add specific classes to that element
-            - For repeated styles: use the same classes on multiple elements
-        -->
-        
-        <div class="bg-blue-50 p-4 rounded-lg mb-6">
-            <h2 class="font-bold text-blue-800 mb-2">🔷 UNIQUE STYLES (Like IDs)</h2>
-            <p class="text-gray-600">Each paragraph has its own unique combination of classes</p>
-        </div>
-
-        <!-- para1 - Unique: blue background, white text, large padding -->
-        <p class="bg-blue-600 text-white p-6 rounded-xl text-lg mb-4">
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quidem sed quam consectetur doloremque a neque odit, nobis incidunt, voluptate dolore ad asperiores quod reiciendis! Necessitatibus quaerat animi sapiente et ullam.
-        </p>
-
-        <!-- para2 - Unique: green background, white text, different styling -->
-        <p class="bg-green-600 text-white p-4 rounded-lg italic mb-4">
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Autem quidem possimus adipisci voluptas atque vel ipsum velit architecto modi eligendi expedita animi sapiente mollitia voluptate repellat praesentium exercitationem, tempore iusto.
-        </p>
-
-        <!-- para3 - Unique: red outline, different style -->
-        <p class="border-4 border-red-500 p-5 rounded-2xl text-gray-700 mb-6">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur deleniti fugit tempora, sit modi, numquam saepe vitae recusandae voluptatem quasi iste nostrum expedita repellendus dolorum qui, ullam laboriosam. Iure, cum.
-        </p>
-
-        <div class="bg-green-50 p-4 rounded-lg mb-6">
-            <h2 class="font-bold text-green-800 mb-2">🟢 REPEATED STYLES (Like Classes)</h2>
-            <p class="text-gray-600">All three paragraphs below use the SAME classes - they look identical!</p>
-        </div>
-
-        <!-- All three paragraphs use the SAME classes (just like a CSS class) -->
-        <p class="bg-amber-100 text-amber-800 p-4 rounded-lg border-l-8 border-amber-500 mb-3">
-            Welcome! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quidem sed quam consectetur doloremque a neque odit.
-        </p>
-
-        <p class="bg-amber-100 text-amber-800 p-4 rounded-lg border-l-8 border-amber-500 mb-3">
-            Welcome! Lorem, ipsum dolor sit amet consectetur adipisicing elit. Autem quidem possimus adipisci voluptas atque vel ipsum.
-        </p>
-
-        <p class="bg-amber-100 text-amber-800 p-4 rounded-lg border-l-8 border-amber-500 mb-6">
-            Welcome! Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequuntur deleniti fugit tempora, sit modi.
-        </p>
-
-        <!-- DIV Examples with unique IDs in traditional CSS, but in Tailwind we use unique class combinations -->
-        <div class="bg-purple-100 p-6 rounded-xl border-2 border-purple-400 mt-6">
-            <h2 class="font-bold text-purple-800 mb-2">📦 DIV 1 (Unique styling)</h2>
-            <p class="text-purple-700">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut velit, harum porro quia explicabo, dolorem omnis incidunt consequuntur dolor magnam nemo delectus inventore deleniti, reiciendis asperiores consequatur assumenda quisquam. Pariatur.</p>
-        </div>
-
-        <div class="bg-indigo-100 p-6 rounded-2xl border-4 border-indigo-500 mt-4 shadow-lg">
-            <h2 class="font-bold text-indigo-800 mb-2">📦 DIV 2 (Different unique styling)</h2>
-            <p class="text-indigo-700">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut velit, harum porro quia explicabo, dolorem omnis incidunt consequuntur dolor magnam nemo delectus inventore deleniti, reiciendis asperiores consequatur assumenda quisquam. Pariatur.</p>
-        </div>
-
-        <!-- Comparison Table -->
-        <!-- <div class="mt-10 bg-white rounded-xl shadow-lg overflow-hidden">
-            <div class="bg-gray-800 text-white p-4">
-                <h2 class="text-xl font-bold text-center">Traditional CSS vs Tailwind CSS</h2>
+        <div class="bg-yellow-50 border-l-8 border-yellow-500 p-5 rounded-lg mb-8">
+            <div class="flex items-center gap-3">
+                <i class="fas fa-exclamation-triangle text-yellow-600 text-xl"></i>
+                <h2 class="font-bold text-xl text-gray-800">The Problem: Repeated Code</h2>
             </div>
-            <table class="w-full text-left">
-                <thead class="bg-gray-100">
-                    <tr>
-                        <th class="p-3">Concept</th>
-                        <th class="p-3">Traditional CSS</th>
-                        <th class="p-3">Tailwind CSS</th>
-                    </tr>
-                </thead>
-                <tbody class="divide-y">
-                    <tr>
-                        <td class="p-3 font-semibold">Unique Style<br><span class="text-sm text-gray-500">(Like ID Selector)</span></td>
-                        <td class="p-3 font-mono text-sm">#para1 { color: red; }</td>
-                        <td class="p-3 font-mono text-sm">class="text-red-600"</td>
-                    </tr>
-                    <tr>
-                        <td class="p-3 font-semibold">Repeated Style<br><span class="text-sm text-gray-500">(Like Class Selector)</span></td>
-                        <td class="p-3 font-mono text-sm">.warning { color: orange; }</td>
-                        <td class="p-3 font-mono text-sm">class="text-orange-500"</td>
-                    </tr>
-                    <tr class="bg-amber-50">
-                        <td class="p-3 font-semibold">Multiple Styles<br><span class="text-sm text-gray-500">(Combining properties)</span></td>
-                        <td class="p-3 font-mono text-sm">.card { padding: 20px; border-radius: 8px; background: white; }</td>
-                        <td class="p-3 font-mono text-sm">class="p-5 rounded-lg bg-white"</td>
-                    </tr>
-                </tbody>
-            </table>
-        </div> -->
+            <p class="text-gray-700 mt-2 ml-8">
+                Look at the two buttons below. They use the <span class="font-mono bg-yellow-200 px-1">SAME 8 classes</span> repeated twice!
+            </p>
+        </div>
+
+        <!-- BAD EXAMPLE: Repeated classes -->
+        <div class="bg-white rounded-xl shadow-md p-6 mb-8">
+            <h3 class="font-bold text-gray-800 mb-4 flex items-center gap-2">
+                <i class="fas fa-times-circle text-red-500"></i> 
+                BAD: Repeated Classes (Don't do this)
+            </h3>
+            <div class="flex gap-4 flex-wrap">
+                <!-- Button 1 - long list of classes -->
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-700 shadow-md">
+                    <i class="fas fa-save"></i> Save
+                </button>
+                <!-- Button 2 - SAME long list repeated -->
+                <button class="bg-blue-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-700 shadow-md">
+                    <i class="fas fa-send"></i> Submit
+                </button>
+            </div>
+            <div class="mt-4 bg-gray-800 text-green-300 p-3 rounded text-xs overflow-x-auto">
+                <code>class="bg-blue-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-700 shadow-md"</code>
+                <p class="text-gray-400 mt-1">↑ This is repeated for every button!</p>
+            </div>
+        </div>
+
+        <!-- ======================================== -->
+        <!-- SOLUTION: Component Extraction -->
+        <!-- ======================================== -->
+        
+        <div class="bg-green-50 border-l-8 border-green-500 p-5 rounded-lg mb-8">
+            <div class="flex items-center gap-3">
+                <i class="fas fa-lightbulb text-green-600 text-xl"></i>
+                <h2 class="font-bold text-xl text-gray-800">The Tailwind Solution: Extract Components</h2>
+            </div>
+            <p class="text-gray-700 mt-2 ml-8">
+                Use <span class="font-bold">@apply</span> in CSS or create a <span class="font-bold">component class</span> to reuse styles.
+            </p>
+        </div>
+
+        <!-- ======================================== -->
+        <!-- METHOD 1: Custom CSS Class with @apply -->
+        <!-- ======================================== -->
+        
+        <div class="bg-white rounded-xl shadow-md p-6 mb-8">
+            <h3 class="font-bold text-gray-800 mb-4 flex items-center gap-2">
+                <i class="fas fa-code text-blue-600"></i> 
+                Method 1: Create a CSS Class with @apply
+            </h3>
+            
+            <!-- Show the CSS code -->
+            <div class="bg-gray-800 text-green-300 p-4 rounded-lg mb-4 text-sm overflow-x-auto">
+                <pre class="font-mono">
+&lt;style&gt;
+    .btn-primary {
+        @apply bg-blue-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-700 shadow-md;
+    }
+&lt;/style&gt;</pre>
+            </div>
+            
+            <!-- Then use it like this -->
+            <div class="flex gap-4 flex-wrap mb-4">
+                <button class="btn-primary">
+                    <i class="fas fa-save"></i> Save
+                </button>
+                <button class="btn-primary">
+                    <i class="fas fa-send"></i> Submit
+                </button>
+                <button class="btn-primary">
+                    <i class="fas fa-trash"></i> Delete
+                </button>
+            </div>
+            
+            <div class="bg-blue-50 p-3 rounded-lg">
+                <p class="text-sm text-gray-700"><i class="fas fa-check-circle text-green-600"></i> Much cleaner! One class name = many Tailwind utilities</p>
+            </div>
+        </div>
+
+        <!-- ======================================== -->
+        <!-- METHOD 2: Reusable Card Component -->
+        <!-- ======================================== -->
+        
+        <div class="bg-white rounded-xl shadow-md p-6 mb-8">
+            <h3 class="font-bold text-gray-800 mb-4 flex items-center gap-2">
+                <i class="fas fa-layer-group text-purple-600"></i> 
+                Method 2: Create a Reusable Card Component
+            </h3>
+            
+            <!-- CSS for card -->
+            <div class="bg-gray-800 text-green-300 p-4 rounded-lg mb-4 text-sm overflow-x-auto">
+                <pre class="font-mono">
+&lt;style&gt;
+    .school-card {
+        @apply bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition;
+    }
+    .card-icon {
+        @apply h-32 flex items-center justify-center;
+    }
+    .card-title {
+        @apply font-bold text-gray-800 text-lg;
+    }
+    .card-button {
+        @apply mt-3 w-full py-2 rounded-lg text-sm font-semibold;
+    }
+&lt;/style&gt;</pre>
+            </div>
+            
+            <!-- Using the card components -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-4">
+                
+                <!-- Card 1 -->
+                <div class="school-card">
+                    <div class="card-icon bg-blue-100">
+                        <i class="fas fa-book text-5xl text-blue-600"></i>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="card-title">Library</h3>
+                        <p class="text-gray-500 text-sm mt-1">5000+ books</p>
+                        <button class="card-button bg-blue-600 text-white hover:bg-blue-700 rounded py-1 px-2 mt-2">Explore</button>
+                    </div>
+                </div>
+                
+                <!-- Card 2 - same classes! -->
+                <div class="school-card">
+                    <div class="card-icon bg-green-100">
+                        <i class="fas fa-futbol text-5xl text-green-600"></i>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="card-title">Sports</h3>
+                        <p class="text-gray-500 text-sm mt-1">10+ activities</p>
+                        <button class="card-button bg-green-600 text-white hover:bg-green-700">Join</button>
+                    </div>
+                </div>
+                
+                <!-- Card 3 - same classes! -->
+                <div class="school-card">
+                    <div class="card-icon bg-purple-100">
+                        <i class="fas fa-microscope text-5xl text-purple-600"></i>
+                    </div>
+                    <div class="p-4 text-center">
+                        <h3 class="card-title">Science Lab</h3>
+                        <p class="text-gray-500 text-sm mt-1">Modern equipment</p>
+                        <button class="card-button bg-purple-600 text-white hover:bg-purple-700">Learn</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======================================== -->
+        <!-- METHOD 3: Reusable Alert Component -->
+        <!-- ======================================== -->
+        
+        <div class="bg-white rounded-xl shadow-md p-6 mb-8">
+            <h3 class="font-bold text-gray-800 mb-4 flex items-center gap-2">
+                <i class="fas fa-bell text-orange-600"></i> 
+                Method 3: Reusable Alert Messages
+            </h3>
+            
+            <!-- CSS for alerts -->
+            <div class="bg-gray-800 text-green-300 p-4 rounded-lg mb-4 text-sm overflow-x-auto">
+                <pre class="font-mono">
+&lt;style&gt;
+    .alert {
+        @apply p-4 rounded-lg mb-3 flex items-center gap-3;
+    }
+    .alert-success {
+        @apply alert bg-green-100 text-green-800 border-l-8 border-green-500;
+    }
+    .alert-warning {
+        @apply alert bg-yellow-100 text-yellow-800 border-l-8 border-yellow-500;
+    }
+    .alert-error {
+        @apply alert bg-red-100 text-red-800 border-l-8 border-red-500;
+    }
+&lt;/style&gt;</pre>
+            </div>
+            
+            <!-- Using the alerts -->
+            <div class="alert-success">
+                <i class="fas fa-check-circle text-xl"></i>
+                <span>Student enrollment successful!</span>
+            </div>
+            <div class="alert-warning">
+                <i class="fas fa-exclamation-triangle text-xl"></i>
+                <span>Exam registration closes tomorrow!</span>
+            </div>
+            <div class="alert-error">
+                <i class="fas fa-times-circle text-xl"></i>
+                <span>Payment failed. Please try again.</span>
+            </div>
+        </div>
+
+        <!-- ======================================== -->
+        <!-- STUDENT PRACTICE -->
+        <!-- ======================================== -->
+        
+        <div class="bg-indigo-50 rounded-xl p-6 mt-8">
+            <div class="flex items-center gap-3 mb-4">
+                <i class="fas fa-pencil-alt text-indigo-600 text-xl"></i>
+                <h2 class="text-xl font-bold text-gray-800">Student Practice (10 minutes)</h2>
+            </div>
+            
+            <div class="space-y-4">
+                <div class="bg-white p-4 rounded-lg">
+                    <p class="font-bold text-gray-800">Task 1: Create a button component</p>
+                    <p class="text-gray-600 text-sm">Create a <span class="font-mono">.btn-secondary</span> class using @apply (gray background, white text, rounded)</p>
+                </div>
+                
+                <div class="bg-white p-4 rounded-lg">
+                    <p class="font-bold text-gray-800">Task 2: Create a profile card component</p>
+                    <p class="text-gray-600 text-sm">Create reusable classes for: card container, avatar, name, role</p>
+                </div>
+                
+                <div class="bg-white p-4 rounded-lg">
+                    <p class="font-bold text-gray-800">Task 3: Create an info alert</p>
+                    <p class="text-gray-600 text-sm">Add a <span class="font-mono">.alert-info</span> class (blue background, blue text)</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ======================================== -->
+        <!-- SUMMARY TABLE -->
+        <!-- ======================================== -->
+        
+        <div class="mt-8 bg-white rounded-xl shadow-md overflow-hidden">
+            <div class="bg-gray-800 text-white p-4">
+                <h2 class="text-xl font-bold text-center">Lesson Summary: Reusing Styles in Tailwind</h2>
+            </div>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left">
+                    <thead class="bg-gray-100">
+                        <tr><th class="p-3">Concept</th><th class="p-3">Traditional CSS</th><th class="p-3">Tailwind CSS</th></tr>
+                    </thead>
+                    <tbody class="divide-y">
+                        <tr><td class="p-3 font-semibold">Reusable Button</td><td class="p-3 font-mono text-sm">.btn { }</td><td class="p-3 font-mono text-sm">@apply bg-blue-600...</td></tr>
+                        <tr class="bg-gray-50"><td class="p-3 font-semibold">Reusable Card</td><td class="p-3 font-mono text-sm">.card { }</td><td class="p-3 font-mono text-sm">@apply bg-white rounded...</td></tr>
+                        <tr><td class="p-3 font-semibold">Reusable Alert</td><td class="p-3 font-mono text-sm">.alert { }</td><td class="p-3 font-mono text-sm">@apply p-4 rounded...</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- FOOTER NOTE -->
+        <div class="mt-6 text-center text-gray-500 text-sm">
+            <i class="fas fa-info-circle"></i> Remember: @apply lets you bundle multiple Tailwind classes into one custom class!
+        </div>
 
     </div>
+
+    <!-- ======================================== -->
+    <!-- STYLES FOR THIS LESSON -->
+    <!-- ======================================== -->
+    <style>
+        /* Method 1: Button component */
+        .btn-primary {
+            @apply bg-blue-600 text-white px-6 py-2 rounded-lg font-semibold hover:bg-blue-700 shadow-md transition;
+        }
+        
+        /* Method 2: Card components */
+        .school-card {
+            @apply bg-white rounded-xl shadow-md overflow-hidden hover:shadow-lg transition;
+        }
+        .card-icon {
+            @apply h-32 flex items-center justify-center;
+        }
+        .card-title {
+            @apply font-bold text-gray-800 text-lg;
+        }
+        .card-button {
+            @apply mt-3 w-full py-2 rounded-lg text-sm font-semibold transition;
+        }
+        
+        /* Method 3: Alert components */
+        .alert {
+            @apply p-4 rounded-lg mb-3 flex items-center gap-3;
+        }
+        .alert-success {
+            @apply alert bg-green-100 text-green-800 border-l-8 border-green-500;
+        }
+        .alert-warning {
+            @apply alert bg-yellow-100 text-yellow-800 border-l-8 border-yellow-500;
+        }
+        .alert-error {
+            @apply alert bg-red-100 text-red-800 border-l-8 border-red-500;
+        }
+    </style>
 
 </body>
 </html>
